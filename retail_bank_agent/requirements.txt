@@ -1,0 +1,4 @@
+google-adk[agent-identity,extensions]==2.1.0
+google-cloud-aiplatform[agent-engines]==1.154.0
+google-cloud-dataplex==2.19.0
+mcp==1.27.2
